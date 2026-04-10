@@ -4,7 +4,7 @@
   padding: 50px 20px 20px;
 }
 
-/* LAYOUT */
+
 .footer-container {
   max-width: 1000px;
   margin: auto;
@@ -14,7 +14,7 @@
   flex-wrap: wrap;
 }
 
-/* SECTIONS */
+
 .footer-section {
   flex: 1;
   min-width: 200px;
@@ -30,7 +30,7 @@
   font-size: 1.1rem;
 }
 
-/* LINKS */
+
 .footer-section a {
   display: block;
   color: #ccc;
@@ -44,7 +44,7 @@
   transform: translateX(5px);
 }
 
-/* SOCIAL ICONS */
+
 .socials {
   text-align: center;
   margin-top: 25px;
@@ -61,7 +61,7 @@
   color: #3498db;
 }
 
-/* BOTTOM */
+
 .footer-bottom {
   text-align: center;
   margin-top: 15px;
@@ -69,7 +69,7 @@
   color: #bbb;
 }
 
-/* RESPONSIVE */
+
 @media (max-width: 768px) {
   .footer-container {
     flex-direction: column;

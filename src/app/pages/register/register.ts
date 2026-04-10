@@ -3,7 +3,7 @@ import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { Router, RouterModule } from '@angular/router';
 
-/* ✅ IMPORT NAVBAR + FOOTER */
+
 import { NavbarComponent } from '../../shared/navbar/navbar';
 import { FooterComponent } from '../../shared/footer/footer';
 
@@ -11,7 +11,7 @@ import { FooterComponent } from '../../shared/footer/footer';
   selector: 'app-register',
   standalone: true,
 
-  /* ✅ ADD THEM HERE */
+  
   imports: [
     CommonModule,
     FormsModule,
@@ -45,7 +45,7 @@ export class RegisterComponent {
     return;
   }
 
-  // ✅ SAVE USER
+  
   const user = {
     username: this.username,
     email: this.email,

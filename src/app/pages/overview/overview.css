@@ -14,7 +14,7 @@ h1 {
   margin-bottom: 30px;
 }
 
-/* SECTIONS */
+
 .section {
   background: white;
   padding: 20px;
@@ -24,7 +24,7 @@ h1 {
   box-shadow: 0 8px 20px rgba(0,0,0,0.08);
 }
 
-/* CARDS */
+
 .cards {
   display: flex;
   gap: 20px;
@@ -46,7 +46,7 @@ h1 {
   transform: translateY(-5px);
 }
 
-/* CTA */
+
 .cta {
   margin-top: 40px;
 }

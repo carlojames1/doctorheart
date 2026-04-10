@@ -1,6 +1,6 @@
 import { Routes } from '@angular/router';
 
-// MAIN PAGES
+
 import { Landing } from './pages/landing/landing';
 import { Home } from './pages/home/home';
 import { About } from './pages/about/about';
@@ -10,7 +10,7 @@ import { RegisterComponent } from './pages/register/register';
 import { OverviewComponent } from './pages/overview/overview';
 import { Disorders } from './pages/disorders/disorders';
 
-// CRANIAL NERVES
+
 import { Olfactory } from './pages/nerves/olfactory/olfactory';
 import { Optic } from './pages/nerves/optic/optic';
 import { Oculomotor } from './pages/nerves/oculomotor/oculomotor';
@@ -26,21 +26,21 @@ import { Hypoglossal } from './pages/nerves/hypoglossal/hypoglossal';
 
 export const routes: Routes = [
 
-  // LANDING (default page)
+  
   { path: '', component: Landing },
 
-  // MAIN NAVIGATION
+  
   { path: 'home', component: Home },
   { path: 'about', component: About },
   { path: 'contact', component: Contact },
   { path: 'login', component: LoginComponent },
   { path: 'register', component: RegisterComponent },
 
-  // CONTENT
+  
   { path: 'overview', component: OverviewComponent },
   { path: 'disorders', component: Disorders },
 
-  // CRANIAL NERVES ROUTES
+  
   { path: 'olfactory', component: Olfactory},
   { path: 'optic', component: Optic },
   { path: 'oculomotor', component: Oculomotor },
@@ -54,7 +54,7 @@ export const routes: Routes = [
   { path: 'accessory', component: Accessory },
   { path: 'hypoglossal', component: Hypoglossal },
 
-  // FALLBACK (if route not found)
+  
   { path: '**', redirectTo: '' }
 
 ];

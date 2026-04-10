@@ -21,7 +21,7 @@ export class LoginComponent {
 
   const savedUser = JSON.parse(localStorage.getItem('user') || '{}');
 
-  // ✅ CHECK REGISTERED USER
+  
   if (
     this.username === savedUser.username &&
     this.password === savedUser.password
@@ -30,7 +30,7 @@ export class LoginComponent {
     this.router.navigate(['/home']);
   }
 
-  // ✅ OPTIONAL: still allow admin
+  
   else if (this.username === 'admin' && this.password === 'admin') {
     this.errorMessage = '';
     this.router.navigate(['/home']);

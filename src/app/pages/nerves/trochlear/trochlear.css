@@ -9,7 +9,7 @@
   margin: auto;
 }
 
-/* HEADER */
+
 .header {
   text-align: center;
   margin-bottom: 50px;
@@ -24,14 +24,14 @@
   color: #666;
 }
 
-/* CONTENT */
+
 .content {
   display: flex;
   flex-direction: column;
   gap: 25px;
 }
 
-/* CARD */
+
 .card {
   background: white;
   padding: 30px;

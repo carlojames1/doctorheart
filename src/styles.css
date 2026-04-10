@@ -3,14 +3,14 @@ html, body {
   margin: 0;
 }
 
-/* MAIN APP LAYOUT */
+
 .app-container {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
 }
 
-/* MAKE PAGE CONTENT EXPAND */
+
 app-home,
 app-landing {
   flex: 1;
